@@ -32,7 +32,7 @@ def display_city_data():
 
 def add_city_data():
 
-    city = input("\nEnter city name: ").strip()
+    city = input("\nEnter city name: ").strip().title()
 
     if city == "":
         print("Error: City name cannot be empty!")
